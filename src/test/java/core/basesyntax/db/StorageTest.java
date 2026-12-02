@@ -1,4 +1,3 @@
-
 package core.basesyntax.db;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;

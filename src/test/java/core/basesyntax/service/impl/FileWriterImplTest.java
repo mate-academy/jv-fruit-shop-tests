@@ -16,7 +16,7 @@ class FileWriterImplTest {
     private FileWriterImpl fileWriter;
 
     @TempDir
-    Path tempDir;
+    private Path tempDir;
 
     @BeforeEach
     void setUp() {

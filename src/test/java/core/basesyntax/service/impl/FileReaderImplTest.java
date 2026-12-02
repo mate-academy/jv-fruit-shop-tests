@@ -17,7 +17,7 @@ class FileReaderImplTest {
     private FileReaderImpl fileReader;
 
     @TempDir
-    Path tempDir;
+    private Path tempDir;
 
     @BeforeEach
     void setUp() {
